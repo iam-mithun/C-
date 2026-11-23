@@ -1,0 +1,6 @@
+@fifthWebAPI_HostAddress = http://localhost:5189
+
+GET {{fifthWebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

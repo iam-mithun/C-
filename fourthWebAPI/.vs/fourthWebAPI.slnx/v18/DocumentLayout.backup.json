@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "O:\\Placement\\C - Sharp\\fourthWebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69A140D1-306D-8F91-D2A6-F14F97A313CF}|fourthWebAPI\\fourthWebAPI.csproj|o:\\placement\\c - sharp\\fourthwebapi\\fourthwebapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A140D1-306D-8F91-D2A6-F14F97A313CF}|fourthWebAPI\\fourthWebAPI.csproj|solutionrelative:fourthwebapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A140D1-306D-8F91-D2A6-F14F97A313CF}|fourthWebAPI\\fourthWebAPI.csproj|o:\\placement\\c - sharp\\fourthwebapi\\fourthwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A140D1-306D-8F91-D2A6-F14F97A313CF}|fourthWebAPI\\fourthWebAPI.csproj|solutionrelative:fourthwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\fourthWebAPI\\fourthWebAPI\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "fourthWebAPI\\Controllers\\StudentController.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\fourthWebAPI\\fourthWebAPI\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "fourthWebAPI\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T04:25:02.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\fourthWebAPI\\fourthWebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "fourthWebAPI\\Program.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\fourthWebAPI\\fourthWebAPI\\Program.cs",
+              "RelativeToolTip": "fourthWebAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T04:22:13.84Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

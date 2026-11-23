@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "O:\\Placement\\C - Sharp\\WebinarProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2FD14D3E-5F2B-4DBA-B5C1-E7591A5BC45B}|WebinarProject\\WebinarProject.csproj|o:\\placement\\c - sharp\\webinarproject\\webinarproject\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FD14D3E-5F2B-4DBA-B5C1-E7591A5BC45B}|WebinarProject\\WebinarProject.csproj|solutionrelative:webinarproject\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FD14D3E-5F2B-4DBA-B5C1-E7591A5BC45B}|WebinarProject\\WebinarProject.csproj|o:\\placement\\c - sharp\\webinarproject\\webinarproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FD14D3E-5F2B-4DBA-B5C1-E7591A5BC45B}|WebinarProject\\WebinarProject.csproj|solutionrelative:webinarproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FD14D3E-5F2B-4DBA-B5C1-E7591A5BC45B}|WebinarProject\\WebinarProject.csproj|o:\\placement\\c - sharp\\webinarproject\\webinarproject\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FD14D3E-5F2B-4DBA-B5C1-E7591A5BC45B}|WebinarProject\\WebinarProject.csproj|solutionrelative:webinarproject\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FD14D3E-5F2B-4DBA-B5C1-E7591A5BC45B}|WebinarProject\\WebinarProject.csproj|o:\\placement\\c - sharp\\webinarproject\\webinarproject\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FD14D3E-5F2B-4DBA-B5C1-E7591A5BC45B}|WebinarProject\\WebinarProject.csproj|solutionrelative:webinarproject\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 168,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\WebinarProject\\WebinarProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebinarProject\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "O:\\Placement\\C - Sharp\\WebinarProject\\WebinarProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebinarProject\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-14T09:34:47.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\WebinarProject\\WebinarProject\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WebinarProject\\Views\\_ViewImports.cshtml",
+              "ToolTip": "O:\\Placement\\C - Sharp\\WebinarProject\\WebinarProject\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "WebinarProject\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-14T09:34:43.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\WebinarProject\\WebinarProject\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebinarProject\\Views\\_ViewStart.cshtml",
+              "ToolTip": "O:\\Placement\\C - Sharp\\WebinarProject\\WebinarProject\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebinarProject\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-14T09:34:39.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\WebinarProject\\WebinarProject\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebinarProject\\Views\\Home\\Index.cshtml",
+              "ToolTip": "O:\\Placement\\C - Sharp\\WebinarProject\\WebinarProject\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebinarProject\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-14T09:32:46.027Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

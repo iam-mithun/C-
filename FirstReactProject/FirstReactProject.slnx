@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="firstreactproject.client/firstreactproject.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="FirstReactProject.Server/FirstReactProject.Server.csproj" />
+</Solution>

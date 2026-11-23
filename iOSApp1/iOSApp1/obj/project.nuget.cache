@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "1PI2T5ZOon8=",
+  "success": true,
+  "projectFilePath": "O:\\Placement\\C - Sharp\\iOSApp1\\iOSApp1\\iOSApp1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\VINCENZO\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.8\\microsoft.net.illink.tasks.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

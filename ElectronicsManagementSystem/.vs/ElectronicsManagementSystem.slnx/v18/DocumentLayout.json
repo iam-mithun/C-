@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|o:\\placement\\c - sharp\\electronicsmanagementsystem\\electronicsmanagementsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|solutionrelative:electronicsmanagementsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|o:\\placement\\c - sharp\\electronicsmanagementsystem\\electronicsmanagementsystem\\models\\dtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|solutionrelative:electronicsmanagementsystem\\models\\dtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|o:\\placement\\c - sharp\\electronicsmanagementsystem\\electronicsmanagementsystem\\models\\dtos\\addproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|solutionrelative:electronicsmanagementsystem\\models\\dtos\\addproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|o:\\placement\\c - sharp\\electronicsmanagementsystem\\electronicsmanagementsystem\\models\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|solutionrelative:electronicsmanagementsystem\\models\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|o:\\placement\\c - sharp\\electronicsmanagementsystem\\electronicsmanagementsystem\\models\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|solutionrelative:electronicsmanagementsystem\\models\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|o:\\placement\\c - sharp\\electronicsmanagementsystem\\electronicsmanagementsystem\\models\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|solutionrelative:electronicsmanagementsystem\\models\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|o:\\placement\\c - sharp\\electronicsmanagementsystem\\electronicsmanagementsystem\\models\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|solutionrelative:electronicsmanagementsystem\\models\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|o:\\placement\\c - sharp\\electronicsmanagementsystem\\electronicsmanagementsystem\\models\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD3351E6-C849-4A42-2A99-9A38C025EA4A}|ElectronicsManagementSystem\\ElectronicsManagementSystem.csproj|solutionrelative:electronicsmanagementsystem\\models\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ElectronicsManagementSystem\\Data\\AppDbContext.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ElectronicsManagementSystem\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T16:02:57.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateProductDto.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Models\\DTOs\\UpdateProductDto.cs",
+              "RelativeDocumentMoniker": "ElectronicsManagementSystem\\Models\\DTOs\\UpdateProductDto.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Models\\DTOs\\UpdateProductDto.cs",
+              "RelativeToolTip": "ElectronicsManagementSystem\\Models\\DTOs\\UpdateProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T15:58:18.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddProductDto.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Models\\DTOs\\AddProductDto.cs",
+              "RelativeDocumentMoniker": "ElectronicsManagementSystem\\Models\\DTOs\\AddProductDto.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Models\\DTOs\\AddProductDto.cs",
+              "RelativeToolTip": "ElectronicsManagementSystem\\Models\\DTOs\\AddProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T15:56:35.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Models\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "ElectronicsManagementSystem\\Models\\Entities\\OrderItem.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Models\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "ElectronicsManagementSystem\\Models\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T15:04:11.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Models\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "ElectronicsManagementSystem\\Models\\Entities\\Customer.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Models\\Entities\\Customer.cs",
+              "RelativeToolTip": "ElectronicsManagementSystem\\Models\\Entities\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T15:01:22.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Order.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Models\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "ElectronicsManagementSystem\\Models\\Entities\\Order.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Models\\Entities\\Order.cs",
+              "RelativeToolTip": "ElectronicsManagementSystem\\Models\\Entities\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T15:01:08.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Models\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "ElectronicsManagementSystem\\Models\\Entities\\Product.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Models\\Entities\\Product.cs",
+              "RelativeToolTip": "ElectronicsManagementSystem\\Models\\Entities\\Product.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T17:50:35.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Category.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Models\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "ElectronicsManagementSystem\\Models\\Entities\\Category.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ElectronicsManagementSystem\\ElectronicsManagementSystem\\Models\\Entities\\Category.cs",
+              "RelativeToolTip": "ElectronicsManagementSystem\\Models\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T14:36:51.642Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+O:\Placement\C - Sharp\EmployeePayroll\EmployeePayroll\bin\Debug\net10.0\EmployeePayroll.exe
+O:\Placement\C - Sharp\EmployeePayroll\EmployeePayroll\bin\Debug\net10.0\EmployeePayroll.deps.json
+O:\Placement\C - Sharp\EmployeePayroll\EmployeePayroll\bin\Debug\net10.0\EmployeePayroll.runtimeconfig.json
+O:\Placement\C - Sharp\EmployeePayroll\EmployeePayroll\bin\Debug\net10.0\EmployeePayroll.dll
+O:\Placement\C - Sharp\EmployeePayroll\EmployeePayroll\bin\Debug\net10.0\EmployeePayroll.pdb
+O:\Placement\C - Sharp\EmployeePayroll\EmployeePayroll\obj\Debug\net10.0\EmployeePayroll.GeneratedMSBuildEditorConfig.editorconfig
+O:\Placement\C - Sharp\EmployeePayroll\EmployeePayroll\obj\Debug\net10.0\EmployeePayroll.AssemblyInfoInputs.cache
+O:\Placement\C - Sharp\EmployeePayroll\EmployeePayroll\obj\Debug\net10.0\EmployeePayroll.AssemblyInfo.cs
+O:\Placement\C - Sharp\EmployeePayroll\EmployeePayroll\obj\Debug\net10.0\EmployeePayroll.csproj.CoreCompileInputs.cache
+O:\Placement\C - Sharp\EmployeePayroll\EmployeePayroll\obj\Debug\net10.0\EmployeePayroll.sourcelink.json
+O:\Placement\C - Sharp\EmployeePayroll\EmployeePayroll\obj\Debug\net10.0\EmployeePayroll.dll
+O:\Placement\C - Sharp\EmployeePayroll\EmployeePayroll\obj\Debug\net10.0\refint\EmployeePayroll.dll
+O:\Placement\C - Sharp\EmployeePayroll\EmployeePayroll\obj\Debug\net10.0\EmployeePayroll.pdb
+O:\Placement\C - Sharp\EmployeePayroll\EmployeePayroll\obj\Debug\net10.0\EmployeePayroll.genruntimeconfig.cache
+O:\Placement\C - Sharp\EmployeePayroll\EmployeePayroll\obj\Debug\net10.0\ref\EmployeePayroll.dll

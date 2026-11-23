@@ -1,0 +1,44 @@
+﻿@page
+@model razorCRUDProject.Pages.IndexModel
+
+<h3>Add Students</h3>
+<form method="post" asp-page-handler="Add">
+    <input asp-for="StudentID" placeholder="StudentID"/>
+    <input asp-for="Name" placeholder="Name"/>
+    <input asp-for="Department" placeholder="Department"/>
+    <input asp-for="Year" placeholder="Year"/>
+    @if(Model.IsEdit)
+    {
+        <button type="submit" asp-page-handler="Update">Update</button>
+    }
+    else
+    {
+        <button type="submit" asp-page-handler="Add">Add</button>
+    }
+    </form>
+
+<hr/>
+
+<table border="1" cellspacing="10" cellpadding="10">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Department</th>
+        <th>Year</th>
+    </tr>
+
+    @foreach (var s in Model.StudentList)
+    {
+        <tr>
+            <td>@s.StudentID</td>
+            <td>@s.Name</td>
+            <td>@s.Department</td>
+            <td>@s.Year</td>
+            <td>
+                <a asp-page-handler="Edit" asp-route-id="@s.StudentID">Edit</a>
+                <a asp-page-handler="Delete" asp-route-id="@s.StudentID">Delete</a>
+            </td>
+        </tr>
+    }
+</table>
+

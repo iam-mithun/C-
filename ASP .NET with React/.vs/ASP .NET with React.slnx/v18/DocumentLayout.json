@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "O:\\Placement\\C - Sharp\\ASP .NET with React\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A89AB15B-218C-8A09-6480-E9673D8C26F2}|ASP .NET with React\\ASP .NET with React.csproj|o:\\placement\\c - sharp\\asp .net with react\\asp .net with react\\controllers\\dcandidatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A89AB15B-218C-8A09-6480-E9673D8C26F2}|ASP .NET with React\\ASP .NET with React.csproj|solutionrelative:asp .net with react\\controllers\\dcandidatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A89AB15B-218C-8A09-6480-E9673D8C26F2}|ASP .NET with React\\ASP .NET with React.csproj|o:\\placement\\c - sharp\\asp .net with react\\asp .net with react\\models\\dcandidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A89AB15B-218C-8A09-6480-E9673D8C26F2}|ASP .NET with React\\ASP .NET with React.csproj|solutionrelative:asp .net with react\\models\\dcandidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A89AB15B-218C-8A09-6480-E9673D8C26F2}|ASP .NET with React\\ASP .NET with React.csproj|o:\\placement\\c - sharp\\asp .net with react\\asp .net with react\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A89AB15B-218C-8A09-6480-E9673D8C26F2}|ASP .NET with React\\ASP .NET with React.csproj|solutionrelative:asp .net with react\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A89AB15B-218C-8A09-6480-E9673D8C26F2}|ASP .NET with React\\ASP .NET with React.csproj|o:\\placement\\c - sharp\\asp .net with react\\asp .net with react\\models\\donationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A89AB15B-218C-8A09-6480-E9673D8C26F2}|ASP .NET with React\\ASP .NET with React.csproj|solutionrelative:asp .net with react\\models\\donationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DCandidateController.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ASP .NET with React\\ASP .NET with React\\Controllers\\DCandidateController.cs",
+              "RelativeDocumentMoniker": "ASP .NET with React\\Controllers\\DCandidateController.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ASP .NET with React\\ASP .NET with React\\Controllers\\DCandidateController.cs",
+              "RelativeToolTip": "ASP .NET with React\\Controllers\\DCandidateController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwBEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:52:45.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ASP .NET with React\\ASP .NET with React\\Program.cs",
+              "RelativeDocumentMoniker": "ASP .NET with React\\Program.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ASP .NET with React\\ASP .NET with React\\Program.cs",
+              "RelativeToolTip": "ASP .NET with React\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T12:23:55.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DCandidate.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ASP .NET with React\\ASP .NET with React\\Models\\DCandidate.cs",
+              "RelativeDocumentMoniker": "ASP .NET with React\\Models\\DCandidate.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ASP .NET with React\\ASP .NET with React\\Models\\DCandidate.cs",
+              "RelativeToolTip": "ASP .NET with React\\Models\\DCandidate.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T12:12:04.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DonationDBContext.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ASP .NET with React\\ASP .NET with React\\Models\\DonationDBContext.cs",
+              "RelativeDocumentMoniker": "ASP .NET with React\\Models\\DonationDBContext.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ASP .NET with React\\ASP .NET with React\\Models\\DonationDBContext.cs",
+              "RelativeToolTip": "ASP .NET with React\\Models\\DonationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T12:05:19.206Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

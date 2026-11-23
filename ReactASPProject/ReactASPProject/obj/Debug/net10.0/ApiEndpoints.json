@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "ReactASPProject.Controllers.CitizenApiController",
+    "Method": "Get",
+    "RelativePath": "api/CitizenApi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ReactASPProject.Controllers.CitizenApiController",
+    "Method": "AddCitizen",
+    "RelativePath": "api/CitizenApi",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "c",
+        "Type": "ReactASPProject.Models.Citizen",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,42 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+@model List<MVC_Project1.Models.Student>
+
+<h2>Student Management</h2>
+<h3>Student Details</h3>
+
+<form asp-action="Add" method="post">
+    <input name="StudentId" placeholder="Student Id"/>
+    <input name="Name" placeholder="Name"/>
+    <input name="Dept"placeholder="Department"/>
+    <input name="Year" placeholder="Year"/>
+    <button type="submit">Add</button>
+</form>
+
+<hr />
+
+<table>
+    <tr>
+        <th>Student Id</th>
+        <th>Name</th>
+        <th>Department</th>
+        <th>Year</th>
+    </tr>
+
+    @foreach(var s in Model)
+    {
+        <tr>
+            <td>s.StudentId</td>
+            <td>@s.Name</td>
+            <td>@s.Dept</td>
+            <td>@s.Year</td>
+            <td>
+                <a asp-action="Delete" asp-route-id="@s.StudentId">Delete</a>
+            </td>
+        </tr>
+    }
+
+</table>
+

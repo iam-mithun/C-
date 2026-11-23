@@ -1,0 +1,17 @@
+O:\Placement\C - Sharp\practical3\practical3\bin\Debug\net10.0-windows\practical3.exe
+O:\Placement\C - Sharp\practical3\practical3\bin\Debug\net10.0-windows\practical3.deps.json
+O:\Placement\C - Sharp\practical3\practical3\bin\Debug\net10.0-windows\practical3.runtimeconfig.json
+O:\Placement\C - Sharp\practical3\practical3\bin\Debug\net10.0-windows\practical3.dll
+O:\Placement\C - Sharp\practical3\practical3\bin\Debug\net10.0-windows\practical3.pdb
+O:\Placement\C - Sharp\practical3\practical3\obj\Debug\net10.0-windows\practical3.Form1.resources
+O:\Placement\C - Sharp\practical3\practical3\obj\Debug\net10.0-windows\practical3.csproj.GenerateResource.cache
+O:\Placement\C - Sharp\practical3\practical3\obj\Debug\net10.0-windows\practical3.GeneratedMSBuildEditorConfig.editorconfig
+O:\Placement\C - Sharp\practical3\practical3\obj\Debug\net10.0-windows\practical3.AssemblyInfoInputs.cache
+O:\Placement\C - Sharp\practical3\practical3\obj\Debug\net10.0-windows\practical3.AssemblyInfo.cs
+O:\Placement\C - Sharp\practical3\practical3\obj\Debug\net10.0-windows\practical3.csproj.CoreCompileInputs.cache
+O:\Placement\C - Sharp\practical3\practical3\obj\Debug\net10.0-windows\practical3.sourcelink.json
+O:\Placement\C - Sharp\practical3\practical3\obj\Debug\net10.0-windows\practical3.dll
+O:\Placement\C - Sharp\practical3\practical3\obj\Debug\net10.0-windows\refint\practical3.dll
+O:\Placement\C - Sharp\practical3\practical3\obj\Debug\net10.0-windows\practical3.pdb
+O:\Placement\C - Sharp\practical3\practical3\obj\Debug\net10.0-windows\practical3.genruntimeconfig.cache
+O:\Placement\C - Sharp\practical3\practical3\obj\Debug\net10.0-windows\ref\practical3.dll

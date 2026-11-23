@@ -1,0 +1,15 @@
+O:\Placement\C - Sharp\semester\semester\obj\Debug\net10.0\semester.GeneratedMSBuildEditorConfig.editorconfig
+O:\Placement\C - Sharp\semester\semester\obj\Debug\net10.0\semester.AssemblyInfoInputs.cache
+O:\Placement\C - Sharp\semester\semester\obj\Debug\net10.0\semester.AssemblyInfo.cs
+O:\Placement\C - Sharp\semester\semester\obj\Debug\net10.0\semester.csproj.CoreCompileInputs.cache
+O:\Placement\C - Sharp\semester\semester\obj\Debug\net10.0\semester.sourcelink.json
+O:\Placement\C - Sharp\semester\semester\bin\Debug\net10.0\semester.exe
+O:\Placement\C - Sharp\semester\semester\bin\Debug\net10.0\semester.deps.json
+O:\Placement\C - Sharp\semester\semester\bin\Debug\net10.0\semester.runtimeconfig.json
+O:\Placement\C - Sharp\semester\semester\bin\Debug\net10.0\semester.dll
+O:\Placement\C - Sharp\semester\semester\bin\Debug\net10.0\semester.pdb
+O:\Placement\C - Sharp\semester\semester\obj\Debug\net10.0\semester.dll
+O:\Placement\C - Sharp\semester\semester\obj\Debug\net10.0\refint\semester.dll
+O:\Placement\C - Sharp\semester\semester\obj\Debug\net10.0\semester.pdb
+O:\Placement\C - Sharp\semester\semester\obj\Debug\net10.0\semester.genruntimeconfig.cache
+O:\Placement\C - Sharp\semester\semester\obj\Debug\net10.0\ref\semester.dll

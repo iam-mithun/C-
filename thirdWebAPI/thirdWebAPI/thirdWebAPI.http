@@ -1,0 +1,6 @@
+@thirdWebAPI_HostAddress = http://localhost:5288
+
+GET {{thirdWebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

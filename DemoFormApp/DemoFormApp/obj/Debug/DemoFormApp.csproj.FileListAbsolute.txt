@@ -1,0 +1,11 @@
+O:\Placement\C - Sharp\DemoFormApp\DemoFormApp\bin\Debug\DemoFormApp.exe.config
+O:\Placement\C - Sharp\DemoFormApp\DemoFormApp\bin\Debug\DemoFormApp.exe
+O:\Placement\C - Sharp\DemoFormApp\DemoFormApp\bin\Debug\DemoFormApp.pdb
+O:\Placement\C - Sharp\DemoFormApp\DemoFormApp\obj\Debug\DemoFormApp.csproj.AssemblyReference.cache
+O:\Placement\C - Sharp\DemoFormApp\DemoFormApp\obj\Debug\DemoFormApp.mainWindow.resources
+O:\Placement\C - Sharp\DemoFormApp\DemoFormApp\obj\Debug\DemoFormApp.Properties.Resources.resources
+O:\Placement\C - Sharp\DemoFormApp\DemoFormApp\obj\Debug\DemoFormApp.csproj.GenerateResource.cache
+O:\Placement\C - Sharp\DemoFormApp\DemoFormApp\obj\Debug\DemoFormApp.csproj.CoreCompileInputs.cache
+O:\Placement\C - Sharp\DemoFormApp\DemoFormApp\obj\Debug\DemoFormApp.exe
+O:\Placement\C - Sharp\DemoFormApp\DemoFormApp\obj\Debug\DemoFormApp.pdb
+O:\Placement\C - Sharp\DemoFormApp\DemoFormApp\obj\Debug\DemoFormApp.Form2.resources

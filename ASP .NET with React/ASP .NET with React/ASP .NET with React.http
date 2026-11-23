@@ -1,0 +1,6 @@
+@ASP_.NET_with_React_HostAddress = http://localhost:5249
+
+GET {{ASP_.NET_with_React_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

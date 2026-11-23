@@ -1,0 +1,95 @@
+﻿@model IEnumerable<DBFirstLogic.Models.Employee>
+
+@{
+    ViewData["Title"] = "Employees";
+}
+
+<div class="container mt-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h3 class="fw-semibold">Employees</h3>
+        <a asp-action="Create" class="btn btn-dark rounded-pill px-4">
+            + New Employee
+        </a>
+    </div>
+
+    <div class="card shadow-sm border-0 rounded-4">
+        <div class="card-body p-0">
+
+            <table class="table table-hover mb-0 align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Salary</th>
+                        <th>Department</th>
+                        <th class="text-center">Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.EmpName</td>
+                            <td>@item.Email</td>
+                            <td>@item.Salary</td>
+                            <td>@item.EmpDept</td>
+                            <td class="text-center">
+                                <a asp-action="Edit" asp-route-id="@item.EmpId" class="btn btn-sm btn-outline-primary rounded-pill">Edit</a>
+                                <a asp-action="Details" asp-route-id="@item.EmpId" class="btn btn-sm btn-outline-success rounded-pill">View</a>
+                                <a asp-action="Delete" asp-route-id="@item.EmpId" class="btn btn-sm btn-outline-danger rounded-pill">Delete</a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+
+            </table>
+
+        </div>
+    </div>
+    <div class="row mb-3">
+        <div class="col-md-3">
+            <label>Latitude</label>
+            <input type="text" id="lat" class="form-control" readonly />
+        </div>
+        <div class="col-md-3">
+            <label>Longitude</label>
+            <input type="text" id="lng" class="form-control" readonly />
+        </div>
+    </div>
+    <div id="map" style="height:400px;"></div>
+    @section Scripts {
+        <script>
+            var map = L.map('map').setView([11.0168, 76.9558], 13);
+
+            L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+                maxZoom: 19,
+                attribution: "&copy; OpenStreetMap contributors"
+            }).addTo(map);
+
+            var marker; // global marker reference
+
+            map.on('click', function (e) {
+
+                var latitude = e.latlng.lat;
+                var longitude = e.latlng.lng;
+
+                // Set values to input boxes
+                document.getElementById("lat").value = latitude;
+                document.getElementById("lng").value = longitude;
+
+                // Remove previous marker if exists
+                if (marker) {
+                    map.removeLayer(marker);
+                }
+
+                // Add new marker
+                marker = L.marker([latitude, longitude]).addTo(map)
+                    .bindPopup("Selected Location")
+                    .openPopup();
+            });
+        </script>
+    }
+
+

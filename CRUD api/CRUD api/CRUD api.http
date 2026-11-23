@@ -1,0 +1,11 @@
+@CRUD api_HostAddress = https://localhost:7292
+@CRUD_api_HostAddress = http://localhost:5035
+
+GET {{CRUD_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{CRUD api_HostAddress}}/api/students
+
+###

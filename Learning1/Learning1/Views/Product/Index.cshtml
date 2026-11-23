@@ -1,0 +1,25 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+<h1>This is the Products Page</h1>
+
+<form method="post">
+    <label>Product Name: </label>
+    <input type="text" name="productName" /> <br /> <br />
+
+    <label>Category: </label>
+    <input type="text" name="category" /> <br /> <br />
+
+    <button type="submit">Submit</button>
+</form>
+
+
+@if(ViewBag.ProductName != null)
+{
+    <h2>Product Details</h2>
+    <h3>Name: @ViewBag.ProductName</h3>
+    <h3>Category: @ViewBag.Category</h3>
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "ContainingType": "StudentManagementSystem.Controllers.SchoolApiController",
+    "Method": "GetSchools",
+    "RelativePath": "api/SchoolApi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StudentManagementSystem.Controllers.StudentApiController",
+    "Method": "GetStudents",
+    "RelativePath": "api/StudentApi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

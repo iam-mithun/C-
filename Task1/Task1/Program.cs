@@ -5,7 +5,11 @@
         string TransactionID;
         float Amount;
         bool IsInternational;
-        double
+
+
+        int a, b = 0;
+
+        
 
 
         //Console.WriteLine(TransactionID);

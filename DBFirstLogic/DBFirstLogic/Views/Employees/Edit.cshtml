@@ -1,0 +1,47 @@
+﻿@model DBFirstLogic.Models.Employee
+
+<div class="container mt-5">
+
+    <div class="card shadow-sm border-0 rounded-4 mx-auto" style="max-width:400px;">
+        <div class="card-body">
+
+            <h4 class="mb-4 text-center fw-semibold">Edit Employee</h4>
+
+            <form asp-action="Edit">
+                <input type="hidden" asp-for="EmpId" />
+
+                <div class="mb-3">
+                    <label asp-for="EmpName" class="form-label"></label>
+                    <input asp-for="EmpName" class="form-control rounded-3" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Email" class="form-label"></label>
+                    <input asp-for="Email" class="form-control rounded-3" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Salary" class="form-label"></label>
+                    <input asp-for="Salary" class="form-control rounded-3" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="EmpDept" class="form-label"></label>
+                    <input asp-for="EmpDept" class="form-control rounded-3" />
+                </div>
+
+                <button type="submit" class="btn btn-dark w-100 rounded-pill">
+                    Save
+                </button>
+            </form>
+
+            <div class="text-center mt-3">
+                <a asp-action="Index" class="btn btn-outline-secondary rounded-pill">
+                    Back
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+</div>

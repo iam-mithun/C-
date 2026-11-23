@@ -1,0 +1,7 @@
+O:\Placement\C - Sharp\CourtHearingSystem\CourtHearingSystem\bin\Debug\CourtHearingSystem.exe.config
+O:\Placement\C - Sharp\CourtHearingSystem\CourtHearingSystem\bin\Debug\CourtHearingSystem.exe
+O:\Placement\C - Sharp\CourtHearingSystem\CourtHearingSystem\bin\Debug\CourtHearingSystem.pdb
+O:\Placement\C - Sharp\CourtHearingSystem\CourtHearingSystem\obj\Debug\CourtHearingSystem.csproj.AssemblyReference.cache
+O:\Placement\C - Sharp\CourtHearingSystem\CourtHearingSystem\obj\Debug\CourtHearingSystem.csproj.CoreCompileInputs.cache
+O:\Placement\C - Sharp\CourtHearingSystem\CourtHearingSystem\obj\Debug\CourtHearingSystem.exe
+O:\Placement\C - Sharp\CourtHearingSystem\CourtHearingSystem\obj\Debug\CourtHearingSystem.pdb

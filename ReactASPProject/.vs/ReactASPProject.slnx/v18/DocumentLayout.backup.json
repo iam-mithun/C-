@@ -1,0 +1,166 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "O:\\Placement\\C - Sharp\\ReactASPProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|o:\\placement\\c - sharp\\reactaspproject\\reactaspproject\\controllers\\citizenapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|solutionrelative:reactaspproject\\controllers\\citizenapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|o:\\placement\\c - sharp\\reactaspproject\\reactaspproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|solutionrelative:reactaspproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|o:\\placement\\c - sharp\\reactaspproject\\reactaspproject\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|solutionrelative:reactaspproject\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|o:\\placement\\c - sharp\\reactaspproject\\reactaspproject\\react_client_app\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|solutionrelative:reactaspproject\\react_client_app\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|o:\\placement\\c - sharp\\reactaspproject\\reactaspproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|solutionrelative:reactaspproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|o:\\placement\\c - sharp\\reactaspproject\\reactaspproject\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|solutionrelative:reactaspproject\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|o:\\placement\\c - sharp\\reactaspproject\\reactaspproject\\models\\citizen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|solutionrelative:reactaspproject\\models\\citizen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|o:\\placement\\c - sharp\\reactaspproject\\reactaspproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|solutionrelative:reactaspproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|o:\\placement\\c - sharp\\reactaspproject\\reactaspproject\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DA4E0ACC-8D95-DB12-5843-F1A29C40E536}|ReactASPProject\\ReactASPProject.csproj|solutionrelative:reactaspproject\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\appsettings.json",
+              "RelativeDocumentMoniker": "ReactASPProject\\appsettings.json",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\appsettings.json",
+              "RelativeToolTip": "ReactASPProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-20T13:22:06.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ReactASPProject\\Models\\ErrorViewModel.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ReactASPProject\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T13:18:42.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "vite.config.js",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\react_client_app\\vite.config.js",
+              "RelativeDocumentMoniker": "ReactASPProject\\react_client_app\\vite.config.js",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\react_client_app\\vite.config.js",
+              "RelativeToolTip": "ReactASPProject\\react_client_app\\vite.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-20T10:20:08.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CitizenApiController.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\Controllers\\CitizenApiController.cs",
+              "RelativeDocumentMoniker": "ReactASPProject\\Controllers\\CitizenApiController.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\Controllers\\CitizenApiController.cs",
+              "RelativeToolTip": "ReactASPProject\\Controllers\\CitizenApiController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T06:03:29.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\Program.cs",
+              "RelativeDocumentMoniker": "ReactASPProject\\Program.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\Program.cs",
+              "RelativeToolTip": "ReactASPProject\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T05:53:11.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ReactASPProject\\Models\\AppDbContext.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "ReactASPProject\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T05:50:17.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Citizen.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\Models\\Citizen.cs",
+              "RelativeDocumentMoniker": "ReactASPProject\\Models\\Citizen.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\Models\\Citizen.cs",
+              "RelativeToolTip": "ReactASPProject\\Models\\Citizen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T05:49:01.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ReactASPProject\\Controllers\\HomeController.cs",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ReactASPProject\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T06:34:46.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ReactASPProject\\Properties\\launchSettings.json",
+              "ToolTip": "O:\\Placement\\C - Sharp\\ReactASPProject\\ReactASPProject\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ReactASPProject\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-20T10:18:33.477Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

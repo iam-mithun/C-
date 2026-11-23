@@ -1,0 +1,15 @@
+O:\Placement\C - Sharp\UML_task\UML_task\obj\Debug\net10.0\UML_task.GeneratedMSBuildEditorConfig.editorconfig
+O:\Placement\C - Sharp\UML_task\UML_task\obj\Debug\net10.0\UML_task.AssemblyInfoInputs.cache
+O:\Placement\C - Sharp\UML_task\UML_task\obj\Debug\net10.0\UML_task.AssemblyInfo.cs
+O:\Placement\C - Sharp\UML_task\UML_task\obj\Debug\net10.0\UML_task.csproj.CoreCompileInputs.cache
+O:\Placement\C - Sharp\UML_task\UML_task\obj\Debug\net10.0\UML_task.sourcelink.json
+O:\Placement\C - Sharp\UML_task\UML_task\bin\Debug\net10.0\UML_task.exe
+O:\Placement\C - Sharp\UML_task\UML_task\bin\Debug\net10.0\UML_task.deps.json
+O:\Placement\C - Sharp\UML_task\UML_task\bin\Debug\net10.0\UML_task.runtimeconfig.json
+O:\Placement\C - Sharp\UML_task\UML_task\bin\Debug\net10.0\UML_task.dll
+O:\Placement\C - Sharp\UML_task\UML_task\bin\Debug\net10.0\UML_task.pdb
+O:\Placement\C - Sharp\UML_task\UML_task\obj\Debug\net10.0\UML_task.dll
+O:\Placement\C - Sharp\UML_task\UML_task\obj\Debug\net10.0\refint\UML_task.dll
+O:\Placement\C - Sharp\UML_task\UML_task\obj\Debug\net10.0\UML_task.pdb
+O:\Placement\C - Sharp\UML_task\UML_task\obj\Debug\net10.0\UML_task.genruntimeconfig.cache
+O:\Placement\C - Sharp\UML_task\UML_task\obj\Debug\net10.0\ref\UML_task.dll
