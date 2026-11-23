@@ -1,0 +1,24 @@
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# .NET build files
+[Bb]in/
+[Oo]bj/
+
+# Build outputs
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Logs
+*.log
+
+# User-specific files
+*.csproj.user
+*.slnx.user
